@@ -1,0 +1,11 @@
+{
+  "src/pages/AddQuestion.tsx": "Required. Main component for adding/editing questions. Should integrate with useDictation, useQuestionTools, and renderTextWithMath utilities. Handle edit mode, custom subjects, Hindi/English dictation, and OCR + NEP AI.",
+  "../utils/mathUtils": "Required. Must contain renderTextWithMath function.",
+  "../hooks/useDictation": "Required. Voice dictation hook.",
+  "../hooks/useQuestionTools": "Required. OCR, NEP, and Docs tools hook.",
+  "functions/src/geminiVoice.ts": "Required. Firebase callable function for Gemini audio intelligence. Should handle audio processing, Gemini API interaction, and JSON parsing.",
+  "src/assets/StyleSheets/inner-page.css": "Required for styling.",
+  "katex/dist/katex.min.css": "Required for LaTeX rendering.",
+  "Component communication": "useDictation and useQuestionTools exactly as you pasted.",
+  "SubjectCode.BIOLOGY": "Required in enums if Biology is used. Otherwise remove that option if you don\u2019t use Biology."
+}

@@ -1,0 +1,36 @@
+Execute DAY 1–2 (CRITICAL) on the local project folder.
+
+Tasks:
+1. Delete deprecated files safely
+2. Remove all usage of dangerouslySetInnerHTML
+3. Harden Content Security Policy in index.html
+4. Fix null safety in main.tsx
+
+Constraints:
+- Follow execution rules strictly
+- Work step-by-step
+- Modify only one file per step
+- Ask for confirmation before deleting or overwriting
+- Show diffs before changes
+- Do not introduce new features
+- Do not refactor unrelated code
+
+Start with STEP 1: file deletion audit.
+
+==================================================
+USER CONFIRMATIONS
+==================================================
+
+STATUS UPDATE:
+I have successfully deleted the following legacy files:
+- src/services/impFiles.html
+- src/App.tsx
+
+I have also added .env to functions/.gitignore.
+
+NEXT TASK:
+Please verify these actions (conceptually) and move to STEP 2: Security Hardening. 
+Tell me specifically what to check in 'src/pages/QuestionBank.tsx' regarding XSS vulnerabilities and how to fix them.
+
+REFERENCE_REPORT:
+- reports/mismatch_report.md
